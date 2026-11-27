@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+node_modules/
+dist/
+*.ehpk
+sms.tsv
+inbox.json
+muted.json
+feedback.jsonl
+scam_model.joblib
+glasses_*.png

@@ -1,0 +1,5 @@
+.env
+venv/
+inbox.json
+muted.json
+feedback.jsonl
